@@ -1,0 +1,2868 @@
+[
+  {
+    "symbol": "SCHD",
+    "name": "Schwab US Dividend Equity ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "배당성장 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Quarterly",
+    "description": "Schwab US Dividend Equity ETF - 배당성장 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 1,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 32.25,
+      "latestPriceKrw": 48955,
+      "annualDividendTtm": 1.061,
+      "annualDividendTtmKrw": 1611,
+      "dividendYieldTtm": 0.0329,
+      "monthlyAverageDividendPerShare": 134,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "JEPI",
+    "name": "JPMorgan Equity Premium Income ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "커버드콜 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Monthly",
+    "description": "JPMorgan Equity Premium Income ETF - 커버드콜 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 2,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "monthly",
+      "highYield",
+      "coveredCall"
+    ],
+    "metrics": {
+      "latestPrice": 56.08,
+      "latestPriceKrw": 85128,
+      "annualDividendTtm": 4.649,
+      "annualDividendTtmKrw": 7057,
+      "dividendYieldTtm": 0.08289999999999999,
+      "monthlyAverageDividendPerShare": 588,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "VYM",
+    "name": "Vanguard High Dividend Yield ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "고배당 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Quarterly",
+    "description": "Vanguard High Dividend Yield ETF - 고배당 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 3,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 157.25,
+      "latestPriceKrw": 238702,
+      "annualDividendTtm": 3.5224,
+      "annualDividendTtmKrw": 5347,
+      "dividendYieldTtm": 0.022400000000000003,
+      "monthlyAverageDividendPerShare": 446,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "DVY",
+    "name": "iShares Select Dividend ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "배당주 ETF",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "iShares Select Dividend ETF - 배당주 ETF (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 4,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 154.13,
+      "latestPriceKrw": 233966,
+      "annualDividendTtm": 3.537,
+      "annualDividendTtmKrw": 5369,
+      "dividendYieldTtm": 0.023076922,
+      "monthlyAverageDividendPerShare": 447,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "SPHD",
+    "name": "Invesco S&P 500 High Dividend Low Vol ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "저변동 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Monthly",
+    "description": "Invesco S&P 500 High Dividend Low Vol ETF - 저변동 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 5,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "monthly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 50.18,
+      "latestPriceKrw": 76172,
+      "annualDividendTtm": 2.1929,
+      "annualDividendTtmKrw": 3329,
+      "dividendYieldTtm": 0.0437,
+      "monthlyAverageDividendPerShare": 277,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "DIVO",
+    "name": "Amplify CWP Enhanced Dividend Income ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "커버드콜 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Monthly",
+    "description": "Amplify CWP Enhanced Dividend Income ETF - 커버드콜 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 6,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "monthly",
+      "coveredCall",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 45.9,
+      "latestPriceKrw": 69675,
+      "annualDividendTtm": 2.3271,
+      "annualDividendTtmKrw": 3532,
+      "dividendYieldTtm": 0.0507,
+      "monthlyAverageDividendPerShare": 294,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "DGRO",
+    "name": "iShares Core Dividend Growth ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "배당성장 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Quarterly",
+    "description": "iShares Core Dividend Growth ETF - 배당성장 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 7,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 74.15,
+      "latestPriceKrw": 112558,
+      "annualDividendTtm": 1.483,
+      "annualDividendTtmKrw": 2251,
+      "dividendYieldTtm": 0.02,
+      "monthlyAverageDividendPerShare": 188,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "HDV",
+    "name": "iShares Core High Dividend ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "고배당 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Quarterly",
+    "description": "iShares Core High Dividend ETF - 고배당 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 8,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 27.65,
+      "latestPriceKrw": 41972,
+      "annualDividendTtm": 0.7963,
+      "annualDividendTtmKrw": 1209,
+      "dividendYieldTtm": 0.0288,
+      "monthlyAverageDividendPerShare": 101,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "SPYD",
+    "name": "SPDR Portfolio S&P 500 High Dividend ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "고배당 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Quarterly",
+    "description": "SPDR Portfolio S&P 500 High Dividend ETF - 고배당 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 9,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 47.23,
+      "latestPriceKrw": 71694,
+      "annualDividendTtm": 1.9978,
+      "annualDividendTtmKrw": 3033,
+      "dividendYieldTtm": 0.042300000000000004,
+      "monthlyAverageDividendPerShare": 253,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "XYLD",
+    "name": "Global X S&P 500 Covered Call ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "커버드콜 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Monthly",
+    "description": "Global X S&P 500 Covered Call ETF - 커버드콜 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 10,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "coveredCall",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 40.36,
+      "latestPriceKrw": 61266,
+      "annualDividendTtm": 4.2822,
+      "annualDividendTtmKrw": 6500,
+      "dividendYieldTtm": 0.1061,
+      "monthlyAverageDividendPerShare": 542,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "QYLD",
+    "name": "Global X NASDAQ 100 Covered Call ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "커버드콜 ETF",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Monthly",
+    "description": "Global X NASDAQ 100 Covered Call ETF - 커버드콜 ETF (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 11,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "coveredCall",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 17.84,
+      "latestPriceKrw": 27081,
+      "annualDividendTtm": 2.0462,
+      "annualDividendTtmKrw": 3106,
+      "dividendYieldTtm": 0.11470000000000001,
+      "monthlyAverageDividendPerShare": 259,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "RYLD",
+    "name": "Global X Russell 2000 Covered Call ETF",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "커버드콜 ETF",
+    "exchange": "NYSEARCA",
+    "dividendFrequency": "Monthly",
+    "description": "Global X Russell 2000 Covered Call ETF - 커버드콜 ETF (NYSEARCA)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 12,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "coveredCall",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 15.58,
+      "latestPriceKrw": 23650,
+      "annualDividendTtm": 1.8462,
+      "annualDividendTtmKrw": 2802,
+      "dividendYieldTtm": 0.1185,
+      "monthlyAverageDividendPerShare": 234,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "PDI",
+    "name": "PIMCO Dynamic Income Fund",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "채권혼합 ETF",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "PIMCO Dynamic Income Fund - 채권혼합 ETF (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 13,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 16.69,
+      "latestPriceKrw": 25335,
+      "annualDividendTtm": 2.65,
+      "annualDividendTtmKrw": 4023,
+      "dividendYieldTtm": 0.1585,
+      "monthlyAverageDividendPerShare": 335,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "GOF",
+    "name": "Guggenheim Strategic Opportunities Fund",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "채권혼합 ETF",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "Guggenheim Strategic Opportunities Fund - 채권혼합 ETF (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 14,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 11.19,
+      "latestPriceKrw": 16986,
+      "annualDividendTtm": 2.19,
+      "annualDividendTtmKrw": 3324,
+      "dividendYieldTtm": 0.1953,
+      "monthlyAverageDividendPerShare": 277,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "UTF",
+    "name": "Cohen & Steers Infrastructure Fund",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "ETF",
+    "category": "인프라 ETF",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "Cohen & Steers Infrastructure Fund - 인프라 ETF (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 15,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "monthly",
+      "reit",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 26.9,
+      "latestPriceKrw": 40834,
+      "annualDividendTtm": 1.86,
+      "annualDividendTtmKrw": 2823,
+      "dividendYieldTtm": 0.06924795,
+      "monthlyAverageDividendPerShare": 235,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "O",
+    "name": "Realty Income",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "리테일 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "Realty Income - 리테일 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 16,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "monthly",
+      "reit",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 62.23,
+      "latestPriceKrw": 94464,
+      "annualDividendTtm": 3.234,
+      "annualDividendTtmKrw": 4909,
+      "dividendYieldTtm": 0.05196015,
+      "monthlyAverageDividendPerShare": 409,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "MAIN",
+    "name": "Main Street Capital",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "BDC",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "Main Street Capital - BDC (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 17,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 51.02,
+      "latestPriceKrw": 77447,
+      "annualDividendTtm": 3.06,
+      "annualDividendTtmKrw": 4645,
+      "dividendYieldTtm": 0.059742287,
+      "monthlyAverageDividendPerShare": 387,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "STAG",
+    "name": "STAG Industrial",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "산업 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "STAG Industrial - 산업 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 18,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "monthly",
+      "reit"
+    ],
+    "metrics": {
+      "latestPrice": 38.09,
+      "latestPriceKrw": 57820,
+      "annualDividendTtm": 1.508,
+      "annualDividendTtmKrw": 2289,
+      "dividendYieldTtm": 0.039373368,
+      "monthlyAverageDividendPerShare": 191,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "WPC",
+    "name": "W. P. Carey",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "다각화 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Monthly",
+    "description": "W. P. Carey - 다각화 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 19,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "monthly",
+      "reit",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 74.9,
+      "latestPriceKrw": 113697,
+      "annualDividendTtm": 3.66,
+      "annualDividendTtmKrw": 5556,
+      "dividendYieldTtm": 0.048793495,
+      "monthlyAverageDividendPerShare": 463,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "NNN",
+    "name": "NNN REIT",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "리테일 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "NNN REIT - 리테일 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 20,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "quarterly",
+      "reit",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 44.98,
+      "latestPriceKrw": 68279,
+      "annualDividendTtm": 2.38,
+      "annualDividendTtmKrw": 3613,
+      "dividendYieldTtm": 0.052538633,
+      "monthlyAverageDividendPerShare": 301,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "OHI",
+    "name": "Omega Healthcare Investors",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "헬스케어 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Omega Healthcare Investors - 헬스케어 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 21,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "reit",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 48.26,
+      "latestPriceKrw": 73258,
+      "annualDividendTtm": 2.68,
+      "annualDividendTtmKrw": 4068,
+      "dividendYieldTtm": 0.054705042,
+      "monthlyAverageDividendPerShare": 339,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "ARCC",
+    "name": "Ares Capital Corporation",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "BDC",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "Ares Capital Corporation - BDC (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 22,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 18.74,
+      "latestPriceKrw": 28447,
+      "annualDividendTtm": 1.92,
+      "annualDividendTtmKrw": 2915,
+      "dividendYieldTtm": 0.10267379,
+      "monthlyAverageDividendPerShare": 243,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "MPW",
+    "name": "Medical Properties Trust",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "헬스케어 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Medical Properties Trust - 헬스케어 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 23,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "reit",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 5.8,
+      "latestPriceKrw": 7888,
+      "annualDividendTtm": 0.44,
+      "annualDividendTtmKrw": 598,
+      "dividendYieldTtm": 0.0759,
+      "monthlyAverageDividendPerShare": 49.833333333333336,
+      "calculationBasisDate": "2026-05-21"
+    }
+  },
+  {
+    "symbol": "FRT",
+    "name": "Federal Realty Investment Trust",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "REIT",
+    "category": "리테일 REIT",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Federal Realty Investment Trust - 리테일 REIT (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 24,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "reit",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 118.61,
+      "latestPriceKrw": 180048,
+      "annualDividendTtm": 4.49,
+      "annualDividendTtmKrw": 6816,
+      "dividendYieldTtm": 0.038686886,
+      "monthlyAverageDividendPerShare": 568,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "KO",
+    "name": "Coca-Cola",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "필수소비재",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Coca-Cola - 필수소비재 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 25,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 81.17,
+      "latestPriceKrw": 123214,
+      "annualDividendTtm": 2.06,
+      "annualDividendTtmKrw": 3127,
+      "dividendYieldTtm": 0.025260575,
+      "monthlyAverageDividendPerShare": 261,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "PEP",
+    "name": "PepsiCo",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "필수소비재",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "PepsiCo - 필수소비재 (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 26,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 148.85,
+      "latestPriceKrw": 225951,
+      "annualDividendTtm": 5.69,
+      "annualDividendTtmKrw": 8637,
+      "dividendYieldTtm": 0.03811374,
+      "monthlyAverageDividendPerShare": 720,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "PG",
+    "name": "Procter & Gamble",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "필수소비재",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Procter & Gamble - 필수소비재 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 27,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 143.4,
+      "latestPriceKrw": 217678,
+      "annualDividendTtm": 4.227,
+      "annualDividendTtmKrw": 6417,
+      "dividendYieldTtm": 0.029675653,
+      "monthlyAverageDividendPerShare": 535,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "CL",
+    "name": "Colgate-Palmolive",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "필수소비재",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Colgate-Palmolive - 필수소비재 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 28,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 90.44,
+      "latestPriceKrw": 137286,
+      "annualDividendTtm": 2.08,
+      "annualDividendTtmKrw": 3157,
+      "dividendYieldTtm": 0.023021583,
+      "monthlyAverageDividendPerShare": 263,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "GIS",
+    "name": "General Mills",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "식품·음료",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "General Mills - 식품·음료 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 29,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 33.47,
+      "latestPriceKrw": 50807,
+      "annualDividendTtm": 2.43,
+      "annualDividendTtmKrw": 3689,
+      "dividendYieldTtm": 0.07227841,
+      "monthlyAverageDividendPerShare": 307,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "K",
+    "name": "Kellanova (Kellogg)",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "식품·음료",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Kellanova (Kellogg) - 식품·음료 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 30,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 80.5,
+      "latestPriceKrw": 109480,
+      "annualDividendTtm": 2.28,
+      "annualDividendTtmKrw": 3101,
+      "dividendYieldTtm": 0.0283,
+      "monthlyAverageDividendPerShare": 258.4166666666667,
+      "calculationBasisDate": "2026-05-21"
+    }
+  },
+  {
+    "symbol": "MO",
+    "name": "Altria Group",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "담배",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Altria Group - 담배 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 31,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 73.71,
+      "latestPriceKrw": 111890,
+      "annualDividendTtm": 4.2,
+      "annualDividendTtmKrw": 6376,
+      "dividendYieldTtm": 0.057275325,
+      "monthlyAverageDividendPerShare": 531,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "PM",
+    "name": "Philip Morris International",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "담배",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Philip Morris International - 담배 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 32,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 188.46,
+      "latestPriceKrw": 286079,
+      "annualDividendTtm": 5.76,
+      "annualDividendTtmKrw": 8744,
+      "dividendYieldTtm": 0.03053597,
+      "monthlyAverageDividendPerShare": 729,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "JNJ",
+    "name": "Johnson & Johnson",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "헬스케어",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Johnson & Johnson - 헬스케어 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 33,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 231.73,
+      "latestPriceKrw": 351762,
+      "annualDividendTtm": 5.2,
+      "annualDividendTtmKrw": 7893,
+      "dividendYieldTtm": 0.022675736,
+      "monthlyAverageDividendPerShare": 658,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "ABBV",
+    "name": "AbbVie",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "제약·바이오",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "AbbVie - 제약·바이오 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 34,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 214.5,
+      "latestPriceKrw": 325607,
+      "annualDividendTtm": 6.74,
+      "annualDividendTtmKrw": 10231,
+      "dividendYieldTtm": 0.031747524,
+      "monthlyAverageDividendPerShare": 853,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "MRK",
+    "name": "Merck & Co.",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "제약·바이오",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Merck & Co. - 제약·바이오 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 35,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 115.88,
+      "latestPriceKrw": 175904,
+      "annualDividendTtm": 3.28,
+      "annualDividendTtmKrw": 4979,
+      "dividendYieldTtm": 0.02902655,
+      "monthlyAverageDividendPerShare": 415,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "PFE",
+    "name": "Pfizer",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "제약·바이오",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Pfizer - 제약·바이오 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 36,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 25.95,
+      "latestPriceKrw": 39392,
+      "annualDividendTtm": 1.72,
+      "annualDividendTtmKrw": 2611,
+      "dividendYieldTtm": 0.066692516,
+      "monthlyAverageDividendPerShare": 218,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "BMY",
+    "name": "Bristol-Myers Squibb",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "제약·바이오",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Bristol-Myers Squibb - 제약·바이오 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 37,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 59.55,
+      "latestPriceKrw": 90396,
+      "annualDividendTtm": 2.5,
+      "annualDividendTtmKrw": 3795,
+      "dividendYieldTtm": 0.04270584,
+      "monthlyAverageDividendPerShare": 316,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "GILD",
+    "name": "Gilead Sciences",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "제약·바이오",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "Gilead Sciences - 제약·바이오 (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 38,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 130.5,
+      "latestPriceKrw": 198096,
+      "annualDividendTtm": 3.19,
+      "annualDividendTtmKrw": 4842,
+      "dividendYieldTtm": 0.024408907,
+      "monthlyAverageDividendPerShare": 404,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "AMGN",
+    "name": "Amgen",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "제약·바이오",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "Amgen - 제약·바이오 (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 39,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 337.42,
+      "latestPriceKrw": 512197,
+      "annualDividendTtm": 9.66,
+      "annualDividendTtmKrw": 14664,
+      "dividendYieldTtm": 0.029134119,
+      "monthlyAverageDividendPerShare": 1222,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "XOM",
+    "name": "ExxonMobil",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "에너지",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "ExxonMobil - 에너지 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 40,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 155.29,
+      "latestPriceKrw": 235727,
+      "annualDividendTtm": 4.04,
+      "annualDividendTtmKrw": 6133,
+      "dividendYieldTtm": 0.025851037,
+      "monthlyAverageDividendPerShare": 511,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "CVX",
+    "name": "Chevron",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "에너지",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Chevron - 에너지 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 41,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 191.01,
+      "latestPriceKrw": 289949,
+      "annualDividendTtm": 6.91,
+      "annualDividendTtmKrw": 10489,
+      "dividendYieldTtm": 0.03611561,
+      "monthlyAverageDividendPerShare": 874,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "VZ",
+    "name": "Verizon Communications",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "통신",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Verizon Communications - 통신 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 42,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 48.27,
+      "latestPriceKrw": 73273,
+      "annualDividendTtm": 2.765,
+      "annualDividendTtmKrw": 4197,
+      "dividendYieldTtm": 0.057820998,
+      "monthlyAverageDividendPerShare": 350,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "T",
+    "name": "AT&T",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "통신",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "AT&T - 통신 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 43,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 25.34,
+      "latestPriceKrw": 38466,
+      "annualDividendTtm": 1.11,
+      "annualDividendTtmKrw": 1685,
+      "dividendYieldTtm": 0.04452467,
+      "monthlyAverageDividendPerShare": 140,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "IBM",
+    "name": "IBM",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "IT 서비스",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "IBM - IT 서비스 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 44,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 252.97,
+      "latestPriceKrw": 384003,
+      "annualDividendTtm": 6.72,
+      "annualDividendTtmKrw": 10201,
+      "dividendYieldTtm": 0.029866666,
+      "monthlyAverageDividendPerShare": 850,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "반도체",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "Broadcom - 반도체 (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 45,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 414.57,
+      "latestPriceKrw": 629309,
+      "annualDividendTtm": 2.48,
+      "annualDividendTtmKrw": 3765,
+      "dividendYieldTtm": 0.005936423,
+      "monthlyAverageDividendPerShare": 314,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "TXN",
+    "name": "Texas Instruments",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "반도체",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "Texas Instruments - 반도체 (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 46,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 298.39,
+      "latestPriceKrw": 452950,
+      "annualDividendTtm": 5.56,
+      "annualDividendTtmKrw": 8440,
+      "dividendYieldTtm": 0.018236684,
+      "monthlyAverageDividendPerShare": 703,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "QCOM",
+    "name": "Qualcomm",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "반도체",
+    "exchange": "NASDAQ",
+    "dividendFrequency": "Quarterly",
+    "description": "Qualcomm - 반도체 (NASDAQ)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 47,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 213.41,
+      "latestPriceKrw": 323952,
+      "annualDividendTtm": 3.56,
+      "annualDividendTtmKrw": 5404,
+      "dividendYieldTtm": 0.017579379,
+      "monthlyAverageDividendPerShare": 450,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "HD",
+    "name": "Home Depot",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "유통",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Home Depot - 유통 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 48,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 313.78,
+      "latestPriceKrw": 476312,
+      "annualDividendTtm": 6.93,
+      "annualDividendTtmKrw": 10520,
+      "dividendYieldTtm": 0.022313092,
+      "monthlyAverageDividendPerShare": 877,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "LOW",
+    "name": "Lowe's",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "유통",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "Lowe's - 유통 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 49,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 217.41,
+      "latestPriceKrw": 330024,
+      "annualDividendTtm": 4.8,
+      "annualDividendTtmKrw": 7286,
+      "dividendYieldTtm": 0.021714544,
+      "monthlyAverageDividendPerShare": 607,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "MMM",
+    "name": "3M",
+    "country": "US",
+    "currency": "USD",
+    "assetType": "STOCK",
+    "category": "산업재",
+    "exchange": "NYSE",
+    "dividendFrequency": "Quarterly",
+    "description": "3M - 산업재 (NYSE)",
+    "riskTag": "환율 및 시장 변동",
+    "popularityRank": 50,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 151.6,
+      "latestPriceKrw": 230126,
+      "annualDividendTtm": 2.97,
+      "annualDividendTtmKrw": 4508,
+      "dividendYieldTtm": 0.019829083,
+      "monthlyAverageDividendPerShare": 376,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "069500",
+    "name": "KODEX 200",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "국내지수 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KODEX 200 - 국내지수 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 1,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 123170,
+      "latestPriceKrw": 123170,
+      "annualDividendTtm": 760,
+      "annualDividendTtmKrw": 760,
+      "dividendYieldTtm": 0.02,
+      "monthlyAverageDividendPerShare": 63.333333333333336,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "161510",
+    "name": "PLUS 고배당주",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "배당 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "PLUS 고배당주 - 배당 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 2,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 27185,
+      "latestPriceKrw": 27185,
+      "annualDividendTtm": 650,
+      "annualDividendTtmKrw": 650,
+      "dividendYieldTtm": 0.0481,
+      "monthlyAverageDividendPerShare": 54.166666666666664,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "466920",
+    "name": "KODEX 미국배당다우존스",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "해외배당 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Monthly",
+    "description": "KODEX 미국배당다우존스 - 해외배당 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 3,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "monthly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 38435,
+      "latestPriceKrw": 38435,
+      "annualDividendTtm": 532,
+      "annualDividendTtmKrw": 532,
+      "dividendYieldTtm": 0.044,
+      "monthlyAverageDividendPerShare": 44.333333333333336,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "448290",
+    "name": "SOL 미국배당다우존스",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "해외배당 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Monthly",
+    "description": "SOL 미국배당다우존스 - 해외배당 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 4,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "monthly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 17385,
+      "latestPriceKrw": 17385,
+      "annualDividendTtm": 529,
+      "annualDividendTtmKrw": 529,
+      "dividendYieldTtm": 0.0439,
+      "monthlyAverageDividendPerShare": 44.083333333333336,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "395160",
+    "name": "TIGER 미국배당다우존스",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "해외배당 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Monthly",
+    "description": "TIGER 미국배당다우존스 - 해외배당 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 5,
+    "isFeatured": true,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "monthly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 42810,
+      "latestPriceKrw": 42810,
+      "annualDividendTtm": 530,
+      "annualDividendTtmKrw": 530,
+      "dividendYieldTtm": 0.0439,
+      "monthlyAverageDividendPerShare": 44.166666666666664,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "336160",
+    "name": "KODEX 배당성장",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "배당성장 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KODEX 배당성장 - 배당성장 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 6,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 100650,
+      "latestPriceKrw": 100650,
+      "annualDividendTtm": 532,
+      "annualDividendTtmKrw": 532,
+      "dividendYieldTtm": 0.038,
+      "monthlyAverageDividendPerShare": 44.333333333333336,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "279540",
+    "name": "KODEX MSCI Korea",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "국내지수 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KODEX MSCI Korea - 국내지수 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 7,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 24395,
+      "latestPriceKrw": 24395,
+      "annualDividendTtm": 362,
+      "annualDividendTtmKrw": 362,
+      "dividendYieldTtm": 0.029,
+      "monthlyAverageDividendPerShare": 30.166666666666668,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "305720",
+    "name": "KODEX 삼성그룹밸류",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "테마 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KODEX 삼성그룹밸류 - 테마 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 8,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 19600,
+      "latestPriceKrw": 19600,
+      "annualDividendTtm": 294,
+      "annualDividendTtmKrw": 294,
+      "dividendYieldTtm": 0.03,
+      "monthlyAverageDividendPerShare": 24.5,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "396500",
+    "name": "TIGER 배당프리미엄",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "커버드콜 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Monthly",
+    "description": "TIGER 배당프리미엄 - 커버드콜 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 9,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "monthly",
+      "coveredCall",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 48060,
+      "latestPriceKrw": 48060,
+      "annualDividendTtm": 690,
+      "annualDividendTtmKrw": 690,
+      "dividendYieldTtm": 0.06,
+      "monthlyAverageDividendPerShare": 57.5,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "455890",
+    "name": "KODEX 고배당",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "고배당 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KODEX 고배당 - 고배당 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 10,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 54995,
+      "latestPriceKrw": 54995,
+      "annualDividendTtm": 558,
+      "annualDividendTtmKrw": 558,
+      "dividendYieldTtm": 0.045,
+      "monthlyAverageDividendPerShare": 46.5,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "105560",
+    "name": "KB금융",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "금융",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KB금융 - 금융 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 11,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 159700,
+      "latestPriceKrw": 159700,
+      "annualDividendTtm": 4598,
+      "annualDividendTtmKrw": 4598,
+      "dividendYieldTtm": 0.029500000000000002,
+      "monthlyAverageDividendPerShare": 383,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "055550",
+    "name": "신한지주",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "금융",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "신한지주 - 금융 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 12,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 98000,
+      "latestPriceKrw": 98000,
+      "annualDividendTtm": 2760,
+      "annualDividendTtmKrw": 2760,
+      "dividendYieldTtm": 0.0291,
+      "monthlyAverageDividendPerShare": 230,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "086790",
+    "name": "하나금융지주",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "금융",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "하나금융지주 - 금융 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 13,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 121500,
+      "latestPriceKrw": 121500,
+      "annualDividendTtm": 4580,
+      "annualDividendTtmKrw": 4580,
+      "dividendYieldTtm": 0.0384,
+      "monthlyAverageDividendPerShare": 382,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "316140",
+    "name": "우리금융지주",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "금융",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "우리금융지주 - 금융 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 14,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 31550,
+      "latestPriceKrw": 31550,
+      "annualDividendTtm": 1380,
+      "annualDividendTtmKrw": 1380,
+      "dividendYieldTtm": 0.0454,
+      "monthlyAverageDividendPerShare": 115,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "138930",
+    "name": "BNK금융지주",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "금융",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "BNK금융지주 - 금융 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 15,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 17410,
+      "latestPriceKrw": 17410,
+      "annualDividendTtm": 765,
+      "annualDividendTtmKrw": 765,
+      "dividendYieldTtm": 0.044500000000000005,
+      "monthlyAverageDividendPerShare": 64,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "175330",
+    "name": "JB금융지주",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "금융",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "JB금융지주 - 금융 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 16,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 25050,
+      "latestPriceKrw": 25050,
+      "annualDividendTtm": 1291,
+      "annualDividendTtmKrw": 1291,
+      "dividendYieldTtm": 0.051500000000000004,
+      "monthlyAverageDividendPerShare": 108,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000370",
+    "name": "한화손해보험",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "보험",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "한화손해보험 - 보험 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 17,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 7180,
+      "latestPriceKrw": 7180,
+      "annualDividendTtm": 350,
+      "annualDividendTtmKrw": 350,
+      "dividendYieldTtm": 0.0636,
+      "monthlyAverageDividendPerShare": 29.166666666666668,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000810",
+    "name": "삼성화재",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "보험",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "삼성화재 - 보험 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 18,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 567000,
+      "latestPriceKrw": 567000,
+      "annualDividendTtm": 19500,
+      "annualDividendTtmKrw": 19500,
+      "dividendYieldTtm": 0.0345,
+      "monthlyAverageDividendPerShare": 1625,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "001450",
+    "name": "현대해상",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "보험",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "현대해상 - 보험 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 19,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 38450,
+      "latestPriceKrw": 38450,
+      "annualDividendTtm": 2400,
+      "annualDividendTtmKrw": 2400,
+      "dividendYieldTtm": 0.0615,
+      "monthlyAverageDividendPerShare": 200,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "082640",
+    "name": "동양생명",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "보험",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "동양생명 - 보험 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 20,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 7770,
+      "latestPriceKrw": 7770,
+      "annualDividendTtm": 600,
+      "annualDividendTtmKrw": 600,
+      "dividendYieldTtm": 0.0706,
+      "monthlyAverageDividendPerShare": 50,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "005930",
+    "name": "삼성전자",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "반도체",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "삼성전자 - 반도체 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 21,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 293000,
+      "latestPriceKrw": 293000,
+      "annualDividendTtm": 1488,
+      "annualDividendTtmKrw": 1488,
+      "dividendYieldTtm": 0.005,
+      "monthlyAverageDividendPerShare": 124,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "005935",
+    "name": "삼성전자우",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "반도체",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "삼성전자우 - 반도체 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 22,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 186700,
+      "latestPriceKrw": 186700,
+      "annualDividendTtm": 1488,
+      "annualDividendTtmKrw": 1488,
+      "dividendYieldTtm": 0.0079,
+      "monthlyAverageDividendPerShare": 124,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000660",
+    "name": "SK하이닉스",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "반도체",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "SK하이닉스 - 반도체 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 23,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 1940000,
+      "latestPriceKrw": 1940000,
+      "annualDividendTtm": 3000,
+      "annualDividendTtmKrw": 3000,
+      "dividendYieldTtm": 0.0015,
+      "monthlyAverageDividendPerShare": 250,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "017670",
+    "name": "SK텔레콤",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "통신",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "SK텔레콤 - 통신 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 24,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 102600,
+      "latestPriceKrw": 102600,
+      "annualDividendTtm": 2490,
+      "annualDividendTtmKrw": 2490,
+      "dividendYieldTtm": 0.0242,
+      "monthlyAverageDividendPerShare": 208,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "030200",
+    "name": "KT",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "통신",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "KT - 통신 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 25,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 55800,
+      "latestPriceKrw": 55800,
+      "annualDividendTtm": 2400,
+      "annualDividendTtmKrw": 2400,
+      "dividendYieldTtm": 0.0431,
+      "monthlyAverageDividendPerShare": 200,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "032640",
+    "name": "LG유플러스",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "통신",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "LG유플러스 - 통신 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 26,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 15670,
+      "latestPriceKrw": 15670,
+      "annualDividendTtm": 660,
+      "annualDividendTtmKrw": 660,
+      "dividendYieldTtm": 0.042199999999999994,
+      "monthlyAverageDividendPerShare": 55,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "096770",
+    "name": "SK이노베이션",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "정유·화학",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "SK이노베이션 - 정유·화학 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 27,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 123400,
+      "latestPriceKrw": 123400,
+      "annualDividendTtm": 2000,
+      "annualDividendTtmKrw": 2000,
+      "dividendYieldTtm": 0.0184,
+      "monthlyAverageDividendPerShare": 167,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "010950",
+    "name": "S-Oil",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "정유·화학",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "S-Oil - 정유·화학 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 28,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "quarterly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 108500,
+      "latestPriceKrw": 108500,
+      "annualDividendTtm": 330,
+      "annualDividendTtmKrw": 330,
+      "dividendYieldTtm": 0.0031,
+      "monthlyAverageDividendPerShare": 28,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "015760",
+    "name": "한국전력",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "유틸리티",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "한국전력 - 유틸리티 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 29,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive"
+    ],
+    "metrics": {
+      "latestPrice": 39550,
+      "latestPriceKrw": 39550,
+      "annualDividendTtm": 1542,
+      "annualDividendTtmKrw": 1542,
+      "dividendYieldTtm": 0.0391,
+      "monthlyAverageDividendPerShare": 129,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "033780",
+    "name": "KT&G",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "필수소비재",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "KT&G - 필수소비재 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 30,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 186700,
+      "latestPriceKrw": 186700,
+      "annualDividendTtm": 6000,
+      "annualDividendTtmKrw": 6000,
+      "dividendYieldTtm": 0.0331,
+      "monthlyAverageDividendPerShare": 500,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000080",
+    "name": "하이트진로",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "식품·음료",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "하이트진로 - 식품·음료 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 31,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 16840,
+      "latestPriceKrw": 16840,
+      "annualDividendTtm": 700,
+      "annualDividendTtmKrw": 700,
+      "dividendYieldTtm": 0.037000000000000005,
+      "monthlyAverageDividendPerShare": 58,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "007310",
+    "name": "오뚜기",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "식품·음료",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "오뚜기 - 식품·음료 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 32,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative"
+    ],
+    "metrics": {
+      "latestPrice": 347500,
+      "latestPriceKrw": 347500,
+      "annualDividendTtm": 9000,
+      "annualDividendTtmKrw": 9000,
+      "dividendYieldTtm": 0.0263,
+      "monthlyAverageDividendPerShare": 750,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "097950",
+    "name": "CJ제일제당",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "식품·음료",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "CJ제일제당 - 식품·음료 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 33,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative"
+    ],
+    "metrics": {
+      "latestPrice": 213500,
+      "latestPriceKrw": 213500,
+      "annualDividendTtm": 6000,
+      "annualDividendTtmKrw": 6000,
+      "dividendYieldTtm": 0.0282,
+      "monthlyAverageDividendPerShare": 500,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "005380",
+    "name": "현대차",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "자동차",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "현대차 - 자동차 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 34,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 657000,
+      "latestPriceKrw": 657000,
+      "annualDividendTtm": 10000,
+      "annualDividendTtmKrw": 10000,
+      "dividendYieldTtm": 0.015,
+      "monthlyAverageDividendPerShare": 833,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000270",
+    "name": "기아",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "자동차",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "기아 - 자동차 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 35,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 164500,
+      "latestPriceKrw": 164500,
+      "annualDividendTtm": 6800,
+      "annualDividendTtmKrw": 6800,
+      "dividendYieldTtm": 0.0405,
+      "monthlyAverageDividendPerShare": 567,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "051910",
+    "name": "LG화학",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "화학",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "LG화학 - 화학 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 36,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive"
+    ],
+    "metrics": {
+      "latestPrice": 346500,
+      "latestPriceKrw": 346500,
+      "annualDividendTtm": 2000,
+      "annualDividendTtmKrw": 2000,
+      "dividendYieldTtm": 0.005699999999999999,
+      "monthlyAverageDividendPerShare": 167,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "005490",
+    "name": "POSCO홀딩스",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "철강",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "POSCO홀딩스 - 철강 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 37,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 445000,
+      "latestPriceKrw": 445000,
+      "annualDividendTtm": 9500,
+      "annualDividendTtmKrw": 9500,
+      "dividendYieldTtm": 0.021400000000000002,
+      "monthlyAverageDividendPerShare": 792,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "010130",
+    "name": "고려아연",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "비철금속",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "고려아연 - 비철금속 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 38,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative"
+    ],
+    "metrics": {
+      "latestPrice": 1418000,
+      "latestPriceKrw": 1418000,
+      "annualDividendTtm": 25000,
+      "annualDividendTtmKrw": 25000,
+      "dividendYieldTtm": 0.0178,
+      "monthlyAverageDividendPerShare": 2083,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "267250",
+    "name": "HD현대",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "지주회사",
+    "exchange": "KRX",
+    "dividendFrequency": "Semiannual",
+    "description": "HD현대 - 지주회사 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 39,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 281500,
+      "latestPriceKrw": 281500,
+      "annualDividendTtm": 5200,
+      "annualDividendTtmKrw": 5200,
+      "dividendYieldTtm": 0.0187,
+      "monthlyAverageDividendPerShare": 433,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "003550",
+    "name": "LG",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "지주회사",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "LG - 지주회사 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 40,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 118400,
+      "latestPriceKrw": 118400,
+      "annualDividendTtm": 3100,
+      "annualDividendTtmKrw": 3100,
+      "dividendYieldTtm": 0.0252,
+      "monthlyAverageDividendPerShare": 258,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "034730",
+    "name": "SK",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "지주회사",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "SK - 지주회사 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 41,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 639000,
+      "latestPriceKrw": 639000,
+      "annualDividendTtm": 8000,
+      "annualDividendTtmKrw": 8000,
+      "dividendYieldTtm": 0.0139,
+      "monthlyAverageDividendPerShare": 667,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000100",
+    "name": "유한양행",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "제약",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "유한양행 - 제약 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 42,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 88000,
+      "latestPriceKrw": 88000,
+      "annualDividendTtm": 600,
+      "annualDividendTtmKrw": 600,
+      "dividendYieldTtm": 0.0070999999999999995,
+      "monthlyAverageDividendPerShare": 50,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "088980",
+    "name": "맥쿼리인프라",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "인프라 펀드",
+    "exchange": "KRX",
+    "dividendFrequency": "Semiannual",
+    "description": "맥쿼리인프라 - 인프라 펀드 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 43,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "highYield",
+      "reit"
+    ],
+    "metrics": {
+      "latestPrice": 11150,
+      "latestPriceKrw": 11150,
+      "annualDividendTtm": 700,
+      "annualDividendTtmKrw": 700,
+      "dividendYieldTtm": 0.05,
+      "monthlyAverageDividendPerShare": 58.333333333333336,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "000720",
+    "name": "현대건설",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "건설",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "현대건설 - 건설 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 44,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive"
+    ],
+    "metrics": {
+      "latestPrice": 149700,
+      "latestPriceKrw": 149700,
+      "annualDividendTtm": 800,
+      "annualDividendTtmKrw": 800,
+      "dividendYieldTtm": 0.0054,
+      "monthlyAverageDividendPerShare": 67,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "047040",
+    "name": "대우건설",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "건설",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "대우건설 - 건설 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 45,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 28450,
+      "latestPriceKrw": 28450,
+      "annualDividendTtm": 250,
+      "annualDividendTtmKrw": 250,
+      "dividendYieldTtm": 0.05,
+      "monthlyAverageDividendPerShare": 20.833333333333332,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "023530",
+    "name": "롯데쇼핑",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "유통",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "롯데쇼핑 - 유통 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 46,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive"
+    ],
+    "metrics": {
+      "latestPrice": 163200,
+      "latestPriceKrw": 163200,
+      "annualDividendTtm": 4000,
+      "annualDividendTtmKrw": 4000,
+      "dividendYieldTtm": 0.0245,
+      "monthlyAverageDividendPerShare": 333,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "004170",
+    "name": "신세계",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "STOCK",
+    "category": "유통",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "신세계 - 유통 (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 47,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative"
+    ],
+    "metrics": {
+      "latestPrice": 540000,
+      "latestPriceKrw": 540000,
+      "annualDividendTtm": 1300,
+      "annualDividendTtmKrw": 1300,
+      "dividendYieldTtm": 0.0022,
+      "monthlyAverageDividendPerShare": 108,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "091160",
+    "name": "KODEX 반도체",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "섹터 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Annual",
+    "description": "KODEX 반도체 - 섹터 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 48,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "aggressive",
+      "growth"
+    ],
+    "metrics": {
+      "latestPrice": 156525,
+      "latestPriceKrw": 156525,
+      "annualDividendTtm": 1200,
+      "annualDividendTtmKrw": 1200,
+      "dividendYieldTtm": 0.0261,
+      "monthlyAverageDividendPerShare": 100,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "102110",
+    "name": "TIGER 200",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "국내지수 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Quarterly",
+    "description": "TIGER 200 - 국내지수 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 49,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "quarterly"
+    ],
+    "metrics": {
+      "latestPrice": 123185,
+      "latestPriceKrw": 123185,
+      "annualDividendTtm": 726,
+      "annualDividendTtmKrw": 726,
+      "dividendYieldTtm": 0.019,
+      "monthlyAverageDividendPerShare": 60.5,
+      "calculationBasisDate": "2026-05-22"
+    }
+  },
+  {
+    "symbol": "439870",
+    "name": "KODEX 월배당",
+    "country": "KR",
+    "currency": "KRW",
+    "assetType": "ETF",
+    "category": "월배당 ETF",
+    "exchange": "KRX",
+    "dividendFrequency": "Monthly",
+    "description": "KODEX 월배당 - 월배당 ETF (KRX)",
+    "riskTag": "시장 및 업종 변동",
+    "popularityRank": 50,
+    "isFeatured": false,
+    "isActive": true,
+    "investmentStyles": [
+      "conservative",
+      "monthly",
+      "highYield"
+    ],
+    "metrics": {
+      "latestPrice": 93295,
+      "latestPriceKrw": 93295,
+      "annualDividendTtm": 630,
+      "annualDividendTtmKrw": 630,
+      "dividendYieldTtm": 0.06,
+      "monthlyAverageDividendPerShare": 52.5,
+      "calculationBasisDate": "2026-05-22"
+    }
+  }
+]

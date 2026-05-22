@@ -1,0 +1,12 @@
+---
+import type { Asset } from "@lifeetf/shared-types";
+import { AssetTableInteractive } from "./AssetTableInteractive";
+
+interface Props {
+  assets: Asset[];
+}
+
+const { assets } = Astro.props;
+---
+
+<AssetTableInteractive assets={assets} client:load />

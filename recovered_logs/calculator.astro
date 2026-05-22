@@ -1,0 +1,23 @@
+---
+import { LumpSumCalculator } from "../components/LumpSumCalculator";
+import PageHero from "../components/PageHero.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { assets } from "@lifeetf/mock-data";
+---
+
+<BaseLayout title="종합 배당 시뮬레이터 - lifeetf">
+  <div class="relative overflow-hidden">
+    {/* Decorative backdrop gradients */}
+    <div class="absolute top-0 right-1/4 -z-10 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
+    
+    <PageHero
+      eyebrow="Dividend Simulator"
+      title="종합 배당 시뮬레이션"
+      description="원하는 배당 종목의 목돈 일시 투자 또는 매달 꾸준히 모아가는 적립식 투자의 배당 흐름을 가상으로 계산해 보세요."
+    />
+  </div>
+
+  <section class="mx-auto max-w-7xl px-5 pb-16">
+    <LumpSumCalculator assets={assets} client:load />
+  </section>
+</BaseLayout>

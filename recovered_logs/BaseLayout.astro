@@ -1,0 +1,41 @@
+"---
+import { Button } from "../components/ui/button";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "DiviTrack - 프리미엄 배당금 조회 및 시뮬레이션 서비스" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+    <meta name="description" content={description} />
+    
+    <!-- Mobile App/PWA Meta Tags for Premium WebView Launch -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0B0F19" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    
+    <title>{title}</title>
+    <!-- Pretendard Webfont CDN Import -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    
+    <!-- Asynchronous Google AdSense Script Integration -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3940256099942544" crossorigin="anonymous"></script>
+  </head>
+  <body class="flex flex-col min-h-screen safe-pb bg-background text-foreground overflow-x-hidden antialiased">
+    
+    <!-- Sticky Glassmorphism Header -->
+    <header class="sticky top-0 z-50 border-b border-border/60 glass-header shadow-sm/5 transition-all">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 md:py-4">
+        <!-- Logo DiviTrack -->
+        <a class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-foreground transition-all active:scale-95" href="/">
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-[#10B981] to-[#8B5CF6] text
+<truncated 9634 bytes>

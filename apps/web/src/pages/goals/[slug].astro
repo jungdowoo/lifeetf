@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { goals, assets } from '@lifeetf/market-data';
+import GoalInteractiveDashboard from '../../components/GoalInteractiveDashboard';
+import AdSenseSlot from '../../components/AdSenseSlot';
+import { formatKrwKorean } from '../../lib/format';
+
+export async function getStaticPaths() {
+  return goals.map((goal) => ({
+    params: { slug: goal.slug },
+    props: { goal },
+  }));
+}
+
+const { goal } = Astro.props;
+---
+
+<BaseLayout title={`${goal.title} 시뮬레이션`}>
+  <div class="relative overflow-hidden pt-12 pb-20">
+    <div 
+      class="absolute top-0 right-1/4 -z-10 h-[500px] w-[500px] rounded-full blur-[120px] opacity-20"
+      style={`background-color: ${goal.accentColor}`}
+    />
+    
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="mb-16 text-center">
+        <div class="mb-6 inline-flex h-20 w-20 items-center justify-center rounded-2xl bg-white/5 text-4xl shadow-xl border border-white/10">
+          {goal.emoji}
+        </div>
+        
+        <h1 class="mb-4 text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white">
+          {goal.title}
+        </h1>
+        
+        <p class="mx-auto max-w-2xl text-base md:text-lg leading-relaxed text-gray-400 mb-6">
+          {goal.description}
+        </p>
+
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/40 px-5 py-2 backdrop-blur-md">
+          <span class="text-sm font-bold text-gray-300">목표 월 배당금</span>
+          <span class="text-lg font-black" style={`color: ${goal.accentColor}`}>
+            {formatKrwKorean(goal.monthlyTargetAmount)}
+          </span>
+        </div>
+      </div>
+
+      <GoalInteractiveDashboard assets={assets} client:load />
+
+      <div class="mt-16">
+        <AdSenseSlot client:load />
+      </div>
+    </div>
+  </div>
+</BaseLayout>

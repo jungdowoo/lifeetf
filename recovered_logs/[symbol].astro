@@ -1,0 +1,51 @@
+"---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { Badge } from "../../components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "../../components/ui/card";
+import { assets } from "@lifeetf/mock-data";
+import { formatKrw, formatPercent } from "../../lib/format";
+import { AssetSpecificCalculator } from "../../components/AssetSpecificCalculator";
+
+export const getStaticPaths = () =>
+  assets.map((asset) => ({
+    params: { symbol: asset.symbol },
+    props: { asset }
+  }));
+
+const { asset } = Astro.props;
+---
+
+<BaseLayout title={`${asset.name} (${asset.symbol}) 분석 시뮬레이션 - lifeetf`}>
+  {/* Header Section */}
+  <div class="relative overflow-hidden border-b border-border/20 bg-secondary/15">
+    {/* Decorative blur elements */}
+    <div class="absolute left-1/4 top-1/2 -z-10 h-72 w-72 rounded-full bg-primary/5 blur-3xl" />
+    
+    <section class="mx-auto max-w-7xl px-5 pb-10 pt-12">
+      <div class="flex flex-wrap items-center gap-2">
+        <Badge variant={asset.country === "US" ? "default" : "secondary"} className="rounded-lg px-2.5 py-0.5 text-[10px] font-extrabold tracking-wide">
+          {asset.country === "US" ? "미국 시장" : "한국 시장"}
+        </Badge>
+        <span class="inline-block text-[10px] font-extrabold tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-lg">
+          {asset.symbol}
+        </span>
+      </div>
+      
+      <h1 class="mt-4 text-3xl font-black tracking-tight text-foreground sm:text-5xl leading-[1.2]">
+        {asset.name}
+      </h1>
+      
+      <p class="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground font-medium">
+        {asset.description}
+      </p>
+    </section>
+  </div>
+
+  {/* Main Dashboard Layout */}
+  <section class="mx-auto max-w-7xl px-5 py-10">
+    <div class="grid gap-8 lg:grid-cols-[1fr_380px]">
+      {/* Left Column: Asset Metrics Info */}
+      <div class="space-y-8">
+        <div>
+ 
+<truncated 5845 bytes>

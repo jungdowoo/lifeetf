@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import AssetTableInteractive from '../../components/AssetTableInteractive';
+import { assets } from '@lifeetf/market-data';
+
+const usAssets = assets.filter(a => a.country === 'US');
+---
+
+<BaseLayout title="미국 배당주">
+  <PageHero
+    eyebrow="US Dividend ETF"
+    title="미국 배당주 분석"
+    description="달러 기반의 안정적인 인컴(Income)을 창출할 수 있는 미국 대표 배당 ETF와 리츠(REITs)의 배당 수익률과 성과를 비교하세요."
+  />
+  <section class="mx-auto max-w-7xl px-5 pb-16">
+    <AssetTableInteractive assets={usAssets} client:load />
+  </section>
+</BaseLayout>

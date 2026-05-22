@@ -1,0 +1,39 @@
+"---
+import AssetTable from "../components/AssetTable.astro";
+import PageHero from "../components/PageHero.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { assets } from "@lifeetf/mock-data";
+---
+
+<BaseLayout title="배당 종목 비교 분석 - lifeetf">
+  <div class="relative overflow-hidden">
+    {/* Decorative background gradient */}
+    <div class="absolute top-0 left-1/3 -z-10 h-[500px] w-[500px] rounded-full bg-primary/5 blur-3xl" />
+    
+    <PageHero
+      eyebrow="Dividend Comparison"
+      title="배당 종목 비교 분석"
+      description="한국(KRW) 및 미국(USD)의 주요 배당 종목을 원화 환산 기준으로 한눈에 검색하고 상세 지표를 비교할 수 있습니다."
+    />
+  </div>
+
+  <section class="mx-auto max-w-7xl px-5 pb-16">
+    {/* Comparison Instructions Card */}
+    <div class="mb-8 rounded-2xl border border-primary/10 bg-primary/5 p-5 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">
+      <div class="space-y-1">
+        <p class="text-xs font-black uppercase text-primary tracking-wider">💡 스마트 비교 가이드</p>
+        <p class="text-[13px] leading-relaxed text-muted-foreground font-medium">
+          미국 종목의 배당금 및 주가는 최신 종가와 TTM 환율을 기준으로 환산되었습니다. 국가 탭 필터를 눌러 시장별로 모아보거나, 검색 기능을 활용하세요.
+        </p>
+      </div>
+      <div class="shrink-0 text-xs font-extrabold text-primary bg-white border border-primary/20 px-3 py-1.5 rounded-xl shadow-sm shadow-primary/5">
+        전체 {assets.length}개 종목 지원
+      </div>
+    </div>
+
+    {/* The Interactive Table Component (Hydrated) */}
+    <AssetTable assets={assets} />
+    
+    {/* Extra Regulatory Disclaimer specifically for Comparison */}
+    <div class="mt-12 rounded-2xl border border-border/40 bg-secondary/15 p-5 text-xs leading-relaxed text-muted-foreground shadow-inner">
+<truncated 602 bytes>

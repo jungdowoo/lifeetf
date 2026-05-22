@@ -1,0 +1,35 @@
+"---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { assets } from "@lifeetf/mock-data";
+import { AssetTableInteractive } from "../../components/AssetTableInteractive";
+
+const usAssets = assets.filter((a) => a.country === "US");
+const monthlyCount = usAssets.filter((a) => a.dividendFrequency === "Monthly").length;
+const highYieldCount = usAssets.filter((a) => a.metrics.dividendYieldTtm >= 0.05).length;
+---
+
+<BaseLayout
+  title="미국 배당주 TOP 50 - DiviTrack | lifeetf.com"
+  description="미국 인기 배당주·ETF 50종목. 커버드콜·리츠·월배당·안정형·고배당 등 성향별 필터 제공. 배당수익률·배당주기·시뮬레이션 한눈에 확인."
+>
+  {/* Hero */}
+  <div class="relative overflow-hidden border-b border-white/5 bg-gradient-to-b from-[#10B981]/5 to-transparent">
+    <section class="mx-auto max-w-7xl px-5 pt-10 pb-8">
+      <div class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-bold text-muted-foreground mb-4">
+        🇺🇸 US Dividend Assets
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-foreground leading-tight">
+        미국 인기 배당주 <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#10B981] to-[#8B5CF6]">TOP 50</span>
+      </h1>
+      <p class="mt-2 text-sm text-muted-foreground font-medium max-w-2xl">
+        SCHD·JEPI·VYM 등 미국 인기 배당 ETF와 KO·ABBV·XOM 등 고배당주 50종목. TTM(최근 12개월) 기준 배당 데이터.
+      </p>
+
+      {/* 요약 통계 */}
+      <div class="flex flex-wrap gap-3 mt-5">
+        <div class="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-[11px]">
+          <span class="text-[#10B981] font-black">{usAssets.length}종목</span>
+          <span class="text-muted-foreground/50">전체</span>
+        </div>
+        <div class="flex items-center gap-1.5 bg-white/5 bor
+<truncated 1368 bytes>

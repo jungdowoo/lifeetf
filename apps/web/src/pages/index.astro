@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DiviTrackDashboard } from '../components/DiviTrackDashboard';
+import GoalCard from '../components/GoalCard';
+import AdSenseSlot from '../components/AdSenseSlot';
+import { assets, goals } from '@lifeetf/market-data';
+---
+
+<BaseLayout title="배당금으로 만드는 월급">
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden">
+    <!-- Background Decorations -->
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div class="absolute -top-40 -right-40 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px]"></div>
+      <div class="absolute -bottom-40 -left-40 w-[500px] h-[500px] bg-[#8B5CF6]/5 rounded-full blur-[120px]"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-7xl px-5 py-16 md:py-24 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 mb-6">
+        <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        <span class="text-xs font-black text-primary tracking-wider uppercase">실시간 배당 데이터</span>
+      </div>
+
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.1] mb-6">
+        배당금으로 만드는<br />
+        <span class="text-gradient-primary">나만의 월급</span>
+      </h1>
+
+      <p class="mx-auto max-w-2xl text-base md:text-lg text-muted-foreground font-medium leading-relaxed mb-10">
+        한국·미국 배당 ETF의 실시간 데이터를 기반으로<br class="hidden md:block" />
+        나만의 포트폴리오를 구성하고, 미래 배당 수익을 시뮬레이션해보세요.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a
+          href="/compare/"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-primary-foreground font-bold text-sm hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+          배당 비교 분석
+        </a>
+        <a
+          href="/guides/"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 border border-white/10 text-foreground font-bold text-sm hover:bg-white/10 transition-colors"
+        >
+          투자 가이드 읽기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DiviTrack Dashboard Section -->
+  <section class="mx-auto max-w-7xl px-5 pb-16">
+    <div class="flex items-center gap-3 mb-8">
+      <div class="w-1 h-8 rounded-full bg-primary"></div>
+      <div>
+        <h2 class="text-2xl md:text-3xl font-black text-foreground tracking-tight">배당 시뮬레이터</h2>
+        <p class="text-sm text-muted-foreground font-medium mt-1">포트폴리오를 구성하고 10년 후 배당 수익을 예측해보세요</p>
+      </div>
+    </div>
+    <DiviTrackDashboard client:load />
+  </section>
+
+  <!-- Ad Slot -->
+  <div class="mx-auto max-w-7xl px-5">
+    <AdSenseSlot client:load />
+  </div>
+
+  <!-- Goals Section -->
+  <section class="mx-auto max-w-7xl px-5 py-16">
+    <div class="text-center mb-12">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/20 mb-4">
+        <span class="text-xs font-black text-[#8B5CF6] tracking-wider uppercase">생활비 목표</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-black text-foreground tracking-tight mb-4">
+        배당금으로 생활비를 벌어보세요
+      </h2>
+      <p class="mx-auto max-w-xl text-muted-foreground font-medium">
+        커피값부터 은퇴 자금까지, 목표 금액에 맞는 최적의 투자 전략을 찾아드립니다.
+      </p>
+    </div>
+
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      {goals.filter(g => g.isActive).sort((a, b) => a.displayOrder - b.displayOrder).map((goal) => (
+        <GoalCard goal={goal} />
+      ))}
+    </div>
+  </section>
+
+  <!-- Ad Slot -->
+  <div class="mx-auto max-w-7xl px-5 pb-16">
+    <AdSenseSlot client:load />
+  </div>
+</BaseLayout>

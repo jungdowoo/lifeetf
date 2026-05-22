@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "coffee",
+    "title": "한 달 커피값 벌기",
+    "emoji": "☕",
+    "monthlyTargetAmount": 30000,
+    "description": "월평균 배당금으로 커피 지출 일부를 보완하는 목표입니다.",
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "slug": "mobile-bill",
+    "title": "통신비 벌기",
+    "emoji": "📱",
+    "monthlyTargetAmount": 70000,
+    "description": "월평균 배당금으로 통신비를 보완하는 목표입니다.",
+    "displayOrder": 2,
+    "isActive": true
+  },
+  {
+    "slug": "transport",
+    "title": "교통비 벌기",
+    "emoji": "🚇",
+    "monthlyTargetAmount": 100000,
+    "description": "월평균 배당금으로 교통비를 보완하는 목표입니다.",
+    "displayOrder": 3,
+    "isActive": true
+  },
+  {
+    "slug": "grocery",
+    "title": "장보기 비용 벌기",
+    "emoji": "🛒",
+    "monthlyTargetAmount": 300000,
+    "description": "월평균 배당금으로 장보기 비용을 보완하는 목표입니다.",
+    "displayOrder": 4,
+    "isActive": true
+  },
+  {
+    "slug": "travel",
+    "title": "해외여행 자금 만들기",
+    "emoji": "✈️",
+    "monthlyTargetAmount": 500000,
+    "description": "월평균 배당금을 여행 자금 마련의 참고 지표로 확인합니다.",
+    "displayOrder": 5,
+    "isActive": true
+  },
+  {
+    "slug": "rent",
+    "title": "월세 보태기",
+    "emoji": "🏠",
+    "monthlyTargetAmount": 700000,
+    "description": "월평균 배당금으로 주거비 일부를 보완하는 목표입니다.",
+    "displayOrder": 6,
+    "isActive": true
+  }
+]

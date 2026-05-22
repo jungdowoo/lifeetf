@@ -1,0 +1,19 @@
+{
+  "name": "lifeetf",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @lifeetf/web dev",
+    "dev:api": "pnpm --filter @lifeetf/api dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.22.3",
+    "typescript": "^5.7.2",
+    "yahoo-finance2": "^3.14.1"
+  }
+}

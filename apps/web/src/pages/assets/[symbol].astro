@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { assets } from '@lifeetf/market-data';
+import { getAssetLongDescription } from '../../data/assetDescriptions';
+import { Badge } from '../../components/ui/badge';
+import { Card, CardContent, CardHeader, CardTitle } from '../../components/ui/card';
+import AssetSpecificCalculator from '../../components/AssetSpecificCalculator';
+import AdSenseSlot from '../../components/AdSenseSlot';
+import { formatKrw, formatPercent } from '../../lib/format';
+
+export async function getStaticPaths() {
+  return assets.map((asset) => ({
+    params: { symbol: asset.symbol },
+    props: { asset },
+  }));
+}
+
+const { asset } = Astro.props;
+const description = getAssetLongDescription(asset.symbol, asset.description, asset.name);
+---
+
+<BaseLayout title={`${asset.name} (${asset.symbol}) 분석`}>
+  <div class="relative overflow-hidden pt-12 pb-20">
+    <div class="absolute top-0 right-0 -z-10 h-[500px] w-[500px] rounded-full bg-emerald-500/10 blur-[120px]" />
+    
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="mb-10 text-center">
+        <div class="mb-6 flex flex-wrap items-center justify-center gap-2">
+          <span class="inline-flex items-center rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-400">
+            {asset.symbol}
+          </span>
+          <span class="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-gray-300">
+            {asset.country === 'US' ? '🇺🇸 미국' : '🇰🇷 한국'}
+          </span>
+          <span class="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-gray-300">
+            {asset.category}
+          </span>
+        </div>
+        
+        <h1 class="mb-6 text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white">
+          {asset.name}
+        </h1>
+        
+        <p class="mx-auto max-w-3xl text-base md:text-lg leading-relaxed text-gray-400">
+          {description}
+        </p>
+      </div>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 mb-12">
+        <Card class="border-white/5 bg-[#161B22]/70 backdrop-blur-xl">
+          <CardHeader class="pb-2">
+            <CardTitle class="text-sm font-medium text-gray-400">현재가</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p class="text-3xl font-black text-white">{formatKrw(asset.metrics.latestPriceKrw)}</p>
+            {asset.country === 'US' && (
+              <p class="mt-1 text-xs text-gray-500">${asset.metrics.latestPrice.toFixed(2)}</p>
+            )}
+          </CardContent>
+        </Card>
+        
+        <Card class="border-white/5 bg-[#161B22]/70 backdrop-blur-xl">
+          <CardHeader class="pb-2">
+            <CardTitle class="text-sm font-medium text-gray-400">배당수익률</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p class="text-3xl font-black text-emerald-400">{formatPercent(asset.metrics.dividendYieldTtm)}</p>
+            <p class="mt-1 text-xs text-gray-500">과거 12개월(TTM) 기준</p>
+          </CardContent>
+        </Card>
+        
+        <Card class="border-white/5 bg-[#161B22]/70 backdrop-blur-xl">
+          <CardHeader class="pb-2">
+            <CardTitle class="text-sm font-medium text-gray-400">연 배당금 (1주당)</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p class="text-3xl font-black text-white">{formatKrw(asset.metrics.annualDividendTtmKrw)}</p>
+            <p class="mt-1 text-xs text-gray-500">배당 주기: {asset.dividendFrequency}</p>
+          </CardContent>
+        </Card>
+        
+        <Card class="border-white/5 bg-[#161B22]/70 backdrop-blur-xl">
+          <CardHeader class="pb-2">
+            <CardTitle class="text-sm font-medium text-gray-400">평균 월 배당금 (1주당)</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p class="text-3xl font-black text-white">{formatKrw(asset.metrics.monthlyAverageDividendPerShare)}</p>
+            <p class="mt-1 text-xs text-gray-500">연 배당금 / 12개월</p>
+          </CardContent>
+        </Card>
+      </div>
+
+      <div class="mb-12">
+        <AdSenseSlot client:load />
+      </div>
+      
+      <AssetSpecificCalculator asset={asset} client:load />
+    </div>
+  </div>
+</BaseLayout>
